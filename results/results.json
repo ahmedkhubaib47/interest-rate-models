@@ -1,0 +1,15 @@
+{
+  "data": "FRED DGS3MO weekly (Fri), 2015-01-01 to 2026-12-25, n=626",
+  "last_3m_rate": 0.0445,
+  "vasicek_mle": {
+    "kappa": 0.0302,
+    "theta": 0.1439,
+    "sigma": 0.0051
+  },
+  "bond_5y_vasicek": 0.7728,
+  "bond_5y_cir_same_params": 0.7724,
+  "sim_5y_vasicek_mean": 0.0586,
+  "sim_5y_vasicek_neg_share": 0.0,
+  "sim_5y_cir_mean": 0.0585,
+  "sim_5y_cir_neg_share": 0.0
+}
