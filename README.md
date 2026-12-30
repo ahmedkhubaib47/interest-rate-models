@@ -60,3 +60,7 @@ Studies 3:573–592. Lord, Koekkoek & van Dijk (2010), Quantitative Finance
 
 ## Citation
 See `CITATION.cff`.
+
+## License
+
+Code: MIT — see `LICENSE`.
